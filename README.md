@@ -7,6 +7,14 @@
 * Currently deepening skills in pipeline orchestration and cloud data storage
 * Motto: "Clean data, clear insights."
 ---
+## Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [pakistan-economic-dataflow](https://github.com/Arooba-21/pakistan-economic-dataflow) | Daily pipeline for Pakistan economic data. Airflow DAGs load it, dbt builds staging and marts with tests, and a Streamlit dashboard shows the result. | Airflow, dbt, PostgreSQL, Docker, Streamlit |
+| [spark-delta-medallion-pipeline](https://github.com/Arooba-21/spark-delta-medallion-pipeline) | Bronze, Silver and Gold layers on Databricks with Delta Lake and incremental loading. | PySpark, Delta Lake, Databricks |
+| [Azure-transit-data-platform](https://github.com/Arooba-21/Azure-transit-data-platform) | Transit data platform on Azure. Data Factory loads ADLS Gen2 and Azure SQL, secrets sit in Key Vault, access runs through Managed Identity and RBAC. | ADF, ADLS Gen2, Azure SQL, Key Vault |
+| [Exchange-rate-airflow-pipeline](https://github.com/Arooba-21/Exchange-rate-airflow-pipeline) | Airflow pipeline that loads exchange rates daily into Postgres, tested locally with S3 on LocalStack. | Airflow, S3, LocalStack, PostgreSQL |
 
 ##  Tech Stack
 
@@ -37,7 +45,7 @@
 
 **AI / Automation / Agents**
 
-![LangChain](https://img.shields.io/badge/n8n-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/n8n-1C3C3C?style=flat-square&logo=n8n&logoColor=white)
 ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/LLM_APIs-412991?style=flat-square&logo=openai&logoColor=white)
 
@@ -52,7 +60,6 @@
 **Frameworks & Tools**
 
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
